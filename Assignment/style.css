@@ -1,0 +1,42 @@
+body {
+    background-color:#F2F0CE ;
+}
+
+h1 {
+    text-align: center;
+    color:#0d09de;
+}
+
+@font-face {
+    font-family:"join";
+    src: url(./PlaywriteGBJ-VariableFont_wght.ttf);
+}
+ .abc {
+    font-family: "join";
+    font-style: italic;
+    color:#9e09de ;
+    font-weight:bold ;
+ }
+.def {
+    font-family:"join" ;
+    font-style: oblique;
+    color: #1AB060;
+    font-weight:bold ;
+}
+
+.abc::first-letter {
+                     font-size:200%;
+                     color: #C91A2E;
+}
+
+.abc::first-line {
+                  color: blue ;
+}
+
+.def::first-letter{
+                   font-size: 200%;
+                   color: rgb(185, 13, 253);
+}
+.def::first-line{
+                 color: deeppink;
+}
